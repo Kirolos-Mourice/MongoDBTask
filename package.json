@@ -1,0 +1,16 @@
+{
+  "name": "mongodb-task",
+  "version": "1.0.0",
+  "description": "MongoDB operations demonstration",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.3.0"
+  },
+  "keywords": ["mongodb", "database", "operations"],
+  "author": "",
+  "license": "ISC"
+} 
